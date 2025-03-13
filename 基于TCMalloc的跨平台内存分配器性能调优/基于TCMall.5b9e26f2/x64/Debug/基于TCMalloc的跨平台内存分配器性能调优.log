@@ -1,0 +1,37 @@
+﻿  Benchmark.cpp
+E:\代码\基于TCMalloc的跨平台内存分配器性能调优\Common.h(247,23): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“Benchmark.cpp”)
+  
+E:\代码\基于TCMalloc的跨平台内存分配器性能调优\Common.h(287,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“Benchmark.cpp”)
+  
+  CentralCache.cpp
+E:\代码\基于TCMalloc的跨平台内存分配器性能调优\Common.h(247,23): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“CentralCache.cpp”)
+  
+E:\代码\基于TCMalloc的跨平台内存分配器性能调优\Common.h(287,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“CentralCache.cpp”)
+  
+  PageCache.cpp
+E:\代码\基于TCMalloc的跨平台内存分配器性能调优\Common.h(247,23): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“PageCache.cpp”)
+  
+E:\代码\基于TCMalloc的跨平台内存分配器性能调优\Common.h(287,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“PageCache.cpp”)
+  
+  ThreadCache.cpp
+E:\代码\基于TCMalloc的跨平台内存分配器性能调优\Common.h(247,23): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“ThreadCache.cpp”)
+  
+E:\代码\基于TCMalloc的跨平台内存分配器性能调优\Common.h(287,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“ThreadCache.cpp”)
+  
+  UnitTest.cpp
+E:\代码\基于TCMalloc的跨平台内存分配器性能调优\Common.h(247,23): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“UnitTest.cpp”)
+  
+E:\代码\基于TCMalloc的跨平台内存分配器性能调优\Common.h(287,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“UnitTest.cpp”)
+  
+  正在生成代码...
+  基于TCMalloc的跨平台内存分配器性能调优.vcxproj -> E:\代码\基于TCMalloc的跨平台内存分配器性能调优\x64\Debug\基于TCMalloc的跨平台内存分配器性能调优.exe
